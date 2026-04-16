@@ -1,0 +1,13 @@
+langchain
+langchain-openai
+langchain-community
+langchain-experimental
+langgraph
+
+tavily-python
+ddgs
+
+faiss-cpu
+
+python-dotenv
+pydantic
